@@ -5,6 +5,7 @@ Kimi и GLM подключаем к Claude Code на Mac и Windows. Qwen Code �
 - [Kimi — установка и настройка](KIMI.md)
 - [GLM — установка и настройка](GLM.md)
 - [Qwen Code на Mac — интерактивный гайд](https://dmitryvdv.github.io/china-models/) — где оплатить Token Plan, взять ключ и проверить модели в `/model`.
+- [Один виджет, пять LLM — интерактивная страница](https://dmitryvdv.github.io/china-models/odin-vidzhet-pyat-llm.html) — как GPT, DeepSeek, Qwen, Kimi и Claude собрали виджет для macOS.
 
 ## Подключение Kimi и GLM к Claude Code
 
